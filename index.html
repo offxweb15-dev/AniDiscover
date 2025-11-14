@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <title>AniDiscover - Find Your Next Anime Adventure</title>
+    <meta name="description" content="Discover and explore the best anime movies and series with AniDiscover. Find your next favorite show with our powerful search and recommendations.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">AniDiscover</a>
+                
+                <!-- Desktop Navigation -->
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#trending">Browse</a></li>
+                    <li><a href="#popular">Popular</a></li>
+                    <li><a href="#new-releases">New Releases</a></li>
+                </ul>
+                
+                <!-- User Actions -->
+                <div class="user-actions">
+                    <button class="btn btn-login">Sign In</button>
+                    <div class="user-avatar" aria-label="User Profile">
+                        <i class="fas fa-user"></i>
+                    </div>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+        
+        <!-- Mobile Menu Overlay -->
+        <div class="mobile-menu-backdrop"></div>
+        <div class="mobile-menu-overlay" id="mobile-menu" role="navigation" aria-hidden="true">
+            <!-- User Profile/Sign Up Section -->
+            <div class="mobile-user-section">
+                <div class="user-avatar">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <div class="user-info">
+                    <p class="user-greeting">Hello, Guest</p>
+                    <div class="user-actions">
+                        <a href="#" class="btn btn-signin">Sign In</a>
+                        <span class="divider">or</span>
+                        <a href="#" class="btn btn-signup">Sign Up</a>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="mobile-nav-links">
+                <a href="#" class="active">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="#trending">
+                    <i class="fas fa-compass"></i>
+                    <span>Browse</span>
+                </a>
+                <a href="#popular">
+                    <i class="fas fa-fire"></i>
+                    <span>Popular</span>
+                </a>
+                <a href="#new-releases">
+                    <i class="fas fa-star"></i>
+                    <span>New Releases</span>
+                </a>
+            </nav>
+            <div class="mobile-menu-social">
+                <a href="https://twitter.com/offx_avnish_" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com/offx._web15/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Discord"><i class="fab fa-discord"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Discover Your Next Anime Adventure</h1>
+                <p class="hero-subtitle">Explore thousands of anime titles and find your next favorite show</p>
+                
+                <div class="search-container">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search anime movies and series..." aria-label="Search anime">
+                        <button class="search-btn" aria-label="Search">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                    <div class="filter-tags">
+                        <span class="tag"><i class="fas fa-fire"></i> Trending</span>
+                        <span class="tag"><i class="fas fa-magic"></i> Fantasy</span>
+                        <span class="tag"><i class="fas fa-robot"></i> Sci-Fi</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Romance</span>
+                        <span class="tag"><i class="fas fa-ghost"></i> Supernatural</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Decorative Elements -->
+        <div class="hero-decorations">
+            <div class="deco-circle deco-1"></div>
+            <div class="deco-circle deco-2"></div>
+            <div class="deco-circle deco-3"></div>
+        </div>
+    </section>
+
+    <!-- Trending Section -->
+    <section id="trending" class="trending-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-title">
+                    <i class="fas fa-fire section-icon"></i>
+                    <h2>Currently Trending</h2>
+                </div>
+                <a href="#" class="view-all">
+                    View All
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="trending-grid" id="trendingAnime">
+                <!-- Anime cards will be populated by JavaScript -->
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Section -->
+    <section id="popular" class="popular-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-title">
+                    <i class="fas fa-star section-icon"></i>
+                    <h2>Popular Anime Films</h2>
+                </div>
+                <a href="#" class="view-all">
+                    View All
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="popular-grid" id="popularAnime">
+                <!-- Anime cards will be populated by JavaScript -->
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- New Releases Section -->
+    <section id="new-releases" class="new-releases-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-title">
+                    <i class="fas fa-calendar-alt section-icon"></i>
+                    <h2>New Releases</h2>
+                </div>
+                <a href="#" class="view-all">
+                    View All
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="new-releases-grid" id="newReleasesAnime">
+                <!-- New releases will be populated by JavaScript -->
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">AniDiscover</div>
+                    <p class="footer-tagline">Your gateway to the world of anime</p>
+                    <div class="footer-social">
+                        <a href="https://twitter.com/offx_avnish_" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/offx._web15/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Discord"><i class="fab fa-discord"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Explore</h4>
+                        <a href="#trending">Trending Now</a>
+                        <a href="#popular">Popular Anime</a>
+                        <a href="#new-releases">New Releases</a>
+                        <a href="#genres">Browse by Genre</a>
+                        <a href="#seasons">Seasonal Anime</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Community</h4>
+                        <a href="#forums">Forums</a>
+                        <a href="#reviews">Reviews</a>
+                        <a href="#recommendations">Recommendations</a>
+                        <a href="#discord">Discord Server</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Legal</h4>
+                        <a href="#terms">Terms of Service</a>
+                        <a href="#privacy">Privacy Policy</a>
+                        <a href="#dmca">DMCA</a>
+                        <a href="#cookies">Cookie Policy</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Support</h4>
+                        <a href="#help">Help Center</a>
+                        <a href="#contact">Contact Us</a>
+                        <a href="#faq">FAQ</a>
+                        <a href="#status">Service Status</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>&copy; 2025 AniDiscover. All rights reserved.</p>
+                    <p>Data provided by <a href="https://www.omdbapi.com/" target="_blank" rel="noopener noreferrer">OMDb API</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="loading-spinner">
+            <div class="spinner"></div>
+            <p>Loading...</p>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
